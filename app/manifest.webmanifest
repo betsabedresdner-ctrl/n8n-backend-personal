@@ -1,0 +1,20 @@
+{
+    "name": "Mi Gym - Seguimiento personal",
+    "short_name": "Mi Gym",
+    "description": "App sencilla para registrar tus hábitos, medidas, fotos y rutinas de gimnasio.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#fff4ec",
+    "theme_color": "#f5a68c",
+    "lang": "es",
+    "icons": [
+        {
+            "src": "icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
